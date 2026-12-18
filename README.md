@@ -29,42 +29,15 @@ I enjoy designing REST APIs, developing microservices, working with relational d
 ![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
----
-
 ### Backend
 
-- Spring Boot
-- Spring MVC
-- Spring Security
-- Spring Data JPA
-- Hibernate
-- REST APIs
-- Microservices
-- Spring Cloud
-- JWT Authentication
-- Maven
+- Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate
+- REST APIs, microservices, Spring Cloud, JWT authentication, Maven
 
----
+### Database and Tools
 
-### Database
-
-- Oracle SQL
-- MySQL
-- JDBC
-
----
-
-### DevOps & Tools
-
-- Git
-- GitHub
-- Docker
-- Jenkins
-- Kubernetes (Learning)
-- Postman
-- IntelliJ IDEA
-- Eclipse
-- VS Code
+- Oracle SQL, MySQL, JDBC
+- Git, GitHub, Docker, Jenkins, Kubernetes (learning), Postman
 
 ---
 
@@ -72,63 +45,39 @@ I enjoy designing REST APIs, developing microservices, working with relational d
 
 ### 🛒 Grocery E-Commerce Microservices
 
-Enterprise-grade grocery platform built using Spring Boot Microservices.
+Enterprise-grade grocery platform built using Spring Boot microservices.
 
-**Highlights**
+**Highlights:** API Gateway, Eureka Service Discovery, Config Server, JWT Authentication, Product, Cart, Inventory, Order, Coupon, and Reward services.
 
-- API Gateway
-- Eureka Service Discovery
-- Config Server
-- JWT Authentication
-- Product Service
-- Cart Service
-- Inventory Service
-- Order Service
-- Coupon Service
-- Reward Service
-
-**Tech**
-
-`Java` `Spring Boot` `Spring Cloud` `Microservices` `MySQL` `Docker`
-
----
+**Tech:** `Java` `Spring Boot` `Spring Cloud` `Microservices` `MySQL` `Docker`
 
 ### 📚 PaperVault
 
-A social platform for researchers where users can discover, share, organize, and discuss research papers.
+A React UI prototype for discovering, sharing, and publishing research papers.
 
-**Tech**
-
-`Java` `Spring Boot` `REST API` `MySQL`
-
----
+**Tech:** `React` `JavaScript` `CSS`
 
 ### 🤖 Knowledge Base Q&A System
 
 An enterprise Retrieval-Augmented Generation (RAG) platform for querying financial and legal documents.
 
-**Focus**
+**Focus:** Document processing, embedding pipelines, vector search, LLM integration, and enterprise knowledge retrieval.
 
-- Document Processing
-- Embedding Pipelines
-- Vector Search
-- LLM Integration
-- Enterprise Knowledge Retrieval
+---
+
+## 🔎 Explore My Repositories
+
+- **Java and full-stack:** [Full-Stack-Training](https://github.com/AnkitSuthar-asce/Full-Stack-Training), [CapstoneProject](https://github.com/AnkitSuthar-asce/CapstoneProject)
+- **AI and NLP:** [AI Semantic Chatbot](https://github.com/AnkitSuthar-asce/AI-Semantic-Chatbot), [News Article Sentiment Analysis](https://github.com/AnkitSuthar-asce/News-Article-Sentimental-Analysis), [PyChatter](https://github.com/AnkitSuthar-asce/PyChatter), [Lung Cancer Stage Prediction](https://github.com/AnkitSuthar-asce/Lung-Cancer-Stage-Prediction)
+- **Web and research:** [PaperVault](https://github.com/AnkitSuthar-asce/Paper-Vault)
+- **Android and IoT:** [SafeMate](https://github.com/AnkitSuthar-asce/SafeMate-Arduino-Bluetooth), [IoT Fire Detection](https://github.com/AnkitSuthar-asce/MULTI-SENSOR-BLUETOOTH-FIRE-ALARM-WITH-RELAY-CONTROLLED-EXHAUST-FAN), [Mausam Weather App](https://github.com/AnkitSuthar-asce/Mausam-Weather-App), [Memory Game](https://github.com/AnkitSuthar-asce/Memory-Game), [Cloud-based Chat Application](https://github.com/AnkitSuthar-asce/Cloud-based-Chat-Application)
 
 ---
 
 ## 📈 Currently Exploring
 
-- Spring Cloud
-- Docker
-- Kubernetes
-- System Design
-- Distributed Systems
-- AWS
-- Generative AI
-- RAG Applications
-
----
+- Spring Cloud, Docker, Kubernetes, System Design, and Distributed Systems
+- AWS, Generative AI, and RAG applications
 
 ## 🎓 Certifications
 
@@ -139,22 +88,10 @@ An enterprise Retrieval-Augmented Generation (RAG) platform for querying financi
 - Data Visualization with Tableau
 - Algorithmic Toolbox
 
----
-
 ## 📫 Connect With Me
 
-📧 **Email**
+- **Email:** ankitsuthar117@gmail.com
+- **LinkedIn:** [ankitsuthar-cse](https://linkedin.com/in/ankitsuthar-cse)
+- **GitHub:** [AnkitSuthar-asce](https://github.com/AnkitSuthar-asce)
 
-ankitsuthar117@gmail.com
-
-💼 **LinkedIn**
-
-https://linkedin.com/in/ankit-suthar-cse
-
-🌍 **GitHub**
-
-https://github.com/AnkitSuthar-asce
-
----
-
-> *"Great software is built through continuous learning, thoughtful design, and attention to detail."*
+> *Great software is built through continuous learning, thoughtful design, and attention to detail.*
